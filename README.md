@@ -1,50 +1,90 @@
-# Hi, I'm Radhika | OmDiaries  
-### Technical Architect | Full Stack Developer (PHP • Laravel • React • Node.js • AWS)
+# Hi, I'm Radhika | OmDiaries
 
-I'm a Full Stack Developer with 9+ years of experience in designing scalable web applications, APIs, and AI-powered tools.  
-I specialize in Laravel, PHP, React, Node.js, and cloud-based solutions.  
-Currently focused on building AI-driven developer tools and automation systems.
+### Technical Architect | Senior Full Stack Developer | AI & GenAI Enthusiast
+
+I am a Full Stack Developer with extensive experience in designing scalable web applications, REST APIs, microservices, and AI-powered developer tools.
+
+I specialize in PHP, Laravel, React, Node.js, AWS, and integrating Generative AI into real-world applications.
+
+Currently focused on building intelligent developer tools, AI automation systems, and open-source Laravel packages.
 
 ---
 
 ## About Me
-- I’m currently building AI-based Laravel developer tools  
-- Exploring AI integration with real-world applications  
-- Creator of the OmDiaries Developer Tools ecosystem  
-- You can ask me about Laravel, PHP, React, Node.js, REST APIs, architecture, and AWS  
-- I also run OM Diaries — a channel on life, tech, and wellness  
+
+- Building AI-powered Laravel developer tools
+- Exploring Generative AI, AI Agents, RAG, and MCP
+- Creator of the OmDiaries Developer Tools ecosystem
+- Interested in software architecture, scalable applications, and AI automation
+- Open-source package developer
+- Sharing knowledge through OmDiaries
 
 ---
 
 ## Tech Skills
 
 ### Backend
-- PHP  
-- Laravel  
-- Node.js  
-- Express.js  
+- PHP, Laravel, Symfony
+- Node.js, Express.js
+- REST APIs and Microservices
 
 ### Frontend
-- React  
-- TailwindCSS  
+- React.js, JavaScript
+- HTML5, CSS3, Tailwind CSS
 
 ### Databases
-- MySQL  
-- MongoDB  
+- MySQL
+- PostgreSQL
+- MongoDB
 
 ### Cloud & DevOps
-- AWS  
-- Docker  
+- AWS
+- Docker
+- Git and CI/CD
+
+### Artificial Intelligence
+- Generative AI
+- OpenAI and Google Gemini
+- AI Agents and MCP
+- Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
 
 ---
 
-## Highlighted Projects
+## Featured Open-Source Projects
 
-### AI Email Assistant for Laravel  
-AI-powered assistant for Laravel 9, 10, and 11 that generates personalized emails using OpenAI.  
-Built by OmDiaries.
+### Laravel AI Email Assistant
 
-Repository: https://github.com/intel1590/laravel-ai-email-assistant  
+An open-source Composer package designed to simplify AI-powered email generation in Laravel applications.
 
+**Key features:**
+- OpenAI and Google Gemini integration
+- AI-powered email generation
+- Reusable and custom email templates
+- Configurable email tones
+- Plain text and HTML output
+- Laravel 12 and 13 dependency support
 
-### “Building smarter tools that make developers faster.”
+**Installation:**
+
+```bash id="kqzdgs"
+composer require omdiaries/laravel-ai-email-assistant
+```
+
+- GitHub: https://github.com/intel1590/laravel-ai-email-assistant
+- Packagist: https://packagist.org/packages/omdiaries/laravel-ai-email-assistant
+
+Contributions, suggestions, and feedback are welcome!
+
+---
+
+## Let's Connect
+
+- GitHub: https://github.com/intel1590
+- OmDiaries: https://github.com/omdiaries
+
+---
+
+### "Building smarter tools that make developers faster."
+
+**If you find my projects useful, consider giving them a star!**
